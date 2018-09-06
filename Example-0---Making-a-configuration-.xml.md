@@ -13,7 +13,10 @@ At the moment every detector,channel and subchannel is reproduced identically ac
 
  
 They are constructed in the .xml configuration via the tag: 
+
 `<mode name="nu" use="1"/>`
+`<mode name="nubar" use="1"/>`
+
 with attributes `name` which is a unique string to identify it and `use` which can be used to turn the mode on and off quickly. 
 
 
