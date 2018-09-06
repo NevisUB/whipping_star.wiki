@@ -42,9 +42,26 @@ but only 3 physics channel spectra (made from adding each channels subchannels)
 *  nu_uboone_numu
 *  nu_uboone_ccpi0
 
-In addition to the layout of the modes, detectors, channels and subchannels, the .xml configuration also need to know where the data lives and what variables in those files are associated with each subchannel. For more on the format required of the files please see here.
+In addition to the layout of the modes, detectors, channels and subchannels, the .xml configuration also need to know where the data lives and what branches in those files are associated with each subchannel. For more on the format required of the files please see [here](https://github.com/NevisUB/whipping_star/wiki/File-Format). For this example we have 4 files:
 
+    ls /uboone/data/users/markross/SBNfit_example_data/
+       signal.root
+       1e1p.root
+       1m1p.root
+       ccpi0.root
 
+We want to associate a branch in each file with a subchannel as defined in the .xml. E.g we want the branch `ereco` in the TTree `events`  of file `1m1p.root` to be associated to the subchannel `nu_uboone_numu_intrinsic`. This is included in the .xml in a relatively self explanatory way as follows:
+
+     <MultisimFile treename="events" filename="/uboone/data/users/markross/SBNfit_example_data/1m1p.root" scale ="1.0" maxevents ="50000" >
+          <parameters names = "ALL"/>
+          <branch
+               name="ereco"
+               type="double"
+               associated_subchannel="nu_uBooNE_numu_intrinsic"
+          />
+     </MultisimFile>
+
+The `scale` attribute allows for an overall normalization for the file if you wish to model a certain POT, and the `maxevents` attribute useful for running over a smaller subset for quick tests. Note the branch attribute `name` must correspond exactly to the TTree branch name and the associated_subchannel must match one as defined in the .xml file. 
 ## Running the example
 
 If compilation was successful, in `/build/example`  there will be an executable `example1` . Running this is as as straightforward as pointing to the configuration file that you wish to run on:
