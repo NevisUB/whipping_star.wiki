@@ -10,6 +10,8 @@ The reconstructed variable that one uses is not restricted at all, it can be any
 
 The weights branch is the standard EventWeight class format in which the string corresponds to the variation name (must be unique) and the vector<double> corresponds to each individual weight for each universe. Note that each vector<double> must be of identical size across different files for the same variation (string) but can change between different variations. Although this form was chosen for ease of use in moving from the artroot EventWeights, in reality so long as the weights are stored in this form in matters not how they were constructed.
 
+If the `weights` branch has a variation corresponding to the `bnbcorrection` weight, then this is used as a overall weight to all universes and not included in the covariance matrix calculation.
+
 Multiple such files (or multiple TTrees in a single file), each corresponding to a different sample or background that one wishes to treat independently, are then used together in SBNfit to construct the covariance matrix. See [Constructing a covariance matrix](https://github.com/NevisUB/whipping_star/wiki/Constructing-a-covariance-matrix). 
 
 If one wishes to do neutrino oscillation studies then in addition to the above two branches the file (or associated friend tree) must also contain
