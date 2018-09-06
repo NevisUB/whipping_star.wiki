@@ -1,4 +1,4 @@
-In this example we will use the provided toy analysis root files to generate a covariance matrix via re-weighting.  
+In this example we will use the provided toy analysis root files to generate a covariance matrix via re-weighting. If you are not familiar with the basic .xml layout I suggest you read  [understanding the .xml config file](https://github.com/NevisUB/whipping_star/wiki/Understanding-the-configuration-.xml) first.
 
 In this simplified example we will have 
 
@@ -62,6 +62,12 @@ We want to associate a branch in each file with a subchannel as defined in the .
      </MultisimFile>
 
 The `scale` attribute allows for an overall normalization for the file if you wish to model a certain POT, and the `maxevents` attribute useful for running over a smaller subset for quick tests. Note the branch attribute `name` must correspond exactly to the TTree branch name and the associated_subchannel must match one as defined in the .xml file. 
+
+## The example code - constructing a covariance matrix
+The example code can be found in [examples/example_1.cxx](https://github.com/NevisUB/whipping_star/blob/master/examples/example_1.cxx) but we will step through the important lines here.
+
+
+
 ## Running the example
 
 If compilation was successful, in `/build/example`  there will be an executable `example1` . Running this is as as straightforward as pointing to the configuration file that you wish to run on:
@@ -71,3 +77,21 @@ If compilation was successful, in `/build/example`  there will be an executable 
 For this particular example (if using the example.xml exactly as is) it should take ~3-4 mins on the gpvms. 
 
 ## Understanding the outputs
+If successful there should be four output root files. Two will be of the form `EXAMPLE1.SBNcovar.root` and `EXAMPLE1.SBNspec.root` and consist of the raw data files produced corresponding to the covariance matrices and the central value spectra respectively. 
+
+The remaining two contain the same information but in more human friendly plot form `SBNfit_covariance_plots_EXAMPLE1.root` and `SBNfit_spectrum_plots_EXAMPLE1.root`. We will look at these first:
+
+### SBNfit_covariance_plots_EXAMPLE1.root
+This file contains 3 plots:
+
+* Full Covariance Matrix 
+* Fractional Covariance Matrix 
+* Correlation Matrix 
+
+An example correlation matrix and covariance matrix is shown below: Note that black horizontal lines show boundaries of channels, where as red lines show boundaries of subchannels within a given channel.
+
+![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/full_correlation_matrix.png?raw=true)
+![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/full_covariance_matrix.png?raw=true)
+![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/frac_covariance_matrix.png?raw=true)
+
+Generated at the same time is individual covariance and correlation matrix plots in the same manner, inside the `individualDir` directory. They are all labeled by which eventweight variation they originate from. Note that due to low numbers of universes in some variations, as well as the fact not all variations affect all subchannels, they are coarser with more negative spaces.
