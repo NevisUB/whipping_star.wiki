@@ -8,7 +8,9 @@ The only two compulsory requirements are:
 
 The weights branch is the standard EventWeight class format in which the string corresponds to the variation name (must be unique) and the vector<double> corresponds to each individual weight for each universe. Note that each vector<double> must be of identical size across different files for the same variation (string) but can change between different variations. 
 
-Some examples of such a simple file can be found at `/uboone/data/users/markross/SBNfit_example_data/1e1p.root`  which contains a single tree (`events`) with the `weights` branch and a reconstructed energy variable `ereco`. 
+Some examples of such a simple file can be found at `/uboone/data/users/markross/SBNfit_example_data/1e1p.root`  which contains a single tree (`events`) with the `weights` branch and a reconstructed energy variable `ereco`.
+
+Multiple such files (or multiple TTrees in a single file), each corresponding to a different sample or background that one wishes to treat independently, are then used together in SBNfit to construct the covariance matrix. See    (see example files at ``/uboone/data/users/markross/SBNfit_example_data`)
 
 If one wishes to do neutrino oscillations then in addition to the above two branches the file (or associated friend tree) must also contain
 * A branch corresponding to true neutrino energy, currently required to be a double
