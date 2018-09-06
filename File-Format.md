@@ -3,7 +3,7 @@ The input file format for SBNfit used to construct covariance matrices and centr
 Input files are simple root files containing one or more TTrees that each analyzer constructs post-analysis from reconstructed variables that they wish to fit in.
 
 The only two compulsory requirements in the input TTree are: 
-* A branch called `weights` that is a std::map<std::string, std::vector<double>>
+* A branch called `weights` that is a std::map\<std::string, std::vector\<double\>\>
 * A branch corresponding to whichever reconstructed variable the final fit and covariance matrix is to be build with, currently required to be a double 
 
 The reconstructed variable that one uses is not restricted at all, it can be anything from reconstructed neutrino energy or reconstructed lepton angle, to hadron multiplicity.
