@@ -7,6 +7,7 @@ The only two compulsory requirements in the input TTree are:
 * A branch corresponding to whichever reconstructed variable the final fit and covariance matrix is to be build with, currently required to be a double
 
 The weights branch is the standard EventWeight class format in which the string corresponds to the variation name (must be unique) and the vector<double> corresponds to each individual weight for each universe. Note that each vector<double> must be of identical size across different files for the same variation (string) but can change between different variations. 
+
 If one wishes to do neutrino oscillations then in addition to the above two branches the file (or associated friend tree) must also contain
 * A branch corresponding to true neutrino energy
 * A branch corresponding to true neutrino oscillation length
