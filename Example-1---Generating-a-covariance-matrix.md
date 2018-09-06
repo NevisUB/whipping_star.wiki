@@ -68,5 +68,6 @@ If compilation was successful, in `/build/example`  there will be an executable 
 
 `./example1 --xml ../../xml/example.xml``
 
+For this particular example (if using the example.xml exactly as is) it should take ~3-4 mins on the gpvms. 
 
 ## Understanding the outputs
