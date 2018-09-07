@@ -88,7 +88,7 @@ This file contains 3 plots:
 * Fractional Covariance Matrix 
 * Correlation Matrix 
 
-An example correlation matrix and covariance matrix is shown below: Note that black horizontal lines show boundaries of channels, where as red lines show boundaries of subchannels within a given channel.
+An example correlation matrix and covariance matrix is shown below: Note that black horizontal lines show boundaries of channels, where as red lines show boundaries of subchannels within a given channel. Note that there are no LEE signal events above 500 MeV so the covariance matrix and entries for these bins are zero everywhere (the vertical and horizontal blue stripes). 
 
 ![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/full_correlation_matrix.png?raw=true)
 ![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/full_covariance_matrix.png?raw=true)
