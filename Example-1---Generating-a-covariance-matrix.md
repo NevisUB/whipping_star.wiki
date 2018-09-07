@@ -123,3 +123,7 @@ Generated at the same time is individual covariance and correlation matrix plots
 ### SBNfit_variance_plots_EXAMPLE1.root
 This file contains a directory for every variation in the eventweight class, and for each variation plots each subchannel's central value alongside every reweighted variation. This is particularly useful to see exactly how each variation effects each and every bin of each subchannel. Note that many variations have no impact on certain reconstructed variables so some of these only show the central value prediction. 
 
+Shown below are two examples, the black crosses show the central value and each multicolored line shows a separate universe's reweighing of the central value.
+
+~[](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/genieqema.png?raw=true)
+~[](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/kplus_feynmanScaling.png?raw=true)
