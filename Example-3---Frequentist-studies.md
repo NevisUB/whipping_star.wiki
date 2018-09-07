@@ -1,3 +1,4 @@
+# Motivation
 These are both toy examples meant only to instruct on statistics, not based on any real data.
 
 ## Discovering the LEE, rejecting background only hypothesis
@@ -6,3 +7,26 @@ These are both toy examples meant only to instruct on statistics, not based on a
 
 ## Excluding the LEE 
 ![Gif](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/exclusion_concept.gif?raw=true)
+
+# Running the code
+Similar to example 2, for example 3 to work one must have already successfully ran example 1.
+To run with Poission sampling only:
+
+
+```./example3 --xml example.xml ```
+
+
+To run with sampling from the calculated covariance matrix:
+
+
+```./example3 --xml example.xml --covariance```
+
+
+Note: Sampling from the covariance matrix was added from a forked branch just yesterday and testing is underway to ensure everything is working, so treat this as preliminary functionality at the moment.
+
+
+# Expected outputs
+(this is representative, not necessarily 100% identical)
+![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/toymc.png?raw=true)
+
+
