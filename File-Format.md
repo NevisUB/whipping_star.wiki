@@ -6,9 +6,9 @@ The only two compulsory requirements in the input TTree are:
 * A branch called `weights` that is a std::map\<std::string, std::vector\<double\>\>
 * A branch corresponding to whichever reconstructed variable the final fit and covariance matrix is to be build with, currently required to be a double 
 
-The reconstructed variable that one uses is not restricted at all, it can be anything from reconstructed neutrino energy or reconstructed lepton angle, to hadron multiplicity.
+The reconstructed variable that one uses is not restricted at all, it can be anything from reconstructed neutrino energy or reconstructed lepton angle to hadron multiplicity.
 
-The weights branch is the standard EventWeight class format in which the string corresponds to the variation name (must be unique) and the vector<double> corresponds to each individual weight for each universe. Note that each vector<double> must be of identical size across different files for the same variation (string) but can change between different variations. Although this form was chosen for ease of use in moving from the artroot EventWeights, in reality so long as the weights are stored in this form in matters not how they were constructed.
+The weights branch is the standard EventWeight class format in which the string corresponds to the variation name (must be unique) and the vector<double> corresponds to each individual weight for each universe. Note that each vector<double> must be of identical size across different files for the same variation (string) but can change between different variations. Although this form was chosen for ease of use in moving from the artroot EventWeights, in reality so long as the weights are stored in this form it matters not how they were constructed.
 
 If the `weights` branch has a variation corresponding to the `bnbcorrection` weight, then this is used as a overall weight to all universes and not included in the covariance matrix calculation.
 
