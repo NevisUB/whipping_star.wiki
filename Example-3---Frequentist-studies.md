@@ -26,7 +26,7 @@ Note: Sampling from the covariance matrix was added from a forked branch just ye
 
 
 # Expected outputs
-(this is representative, not necessarily 100% identical)
+Currently this example generates PDF distributions for the case of excluding the LEE hypothesis and shows the power, significance and CLs of the test for a variety of possible points, assuming the bkg model is true (this plot is representative, not necessarily 100% identical to what you will get)
 ![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/toymc.png?raw=true)
 
 
