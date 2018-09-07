@@ -72,14 +72,14 @@ The example code can be found in [examples/example_1.cxx](https://github.com/Nev
 
 If compilation was successful, in `/build/example`  there will be an executable `example1` . Running this is as as straightforward as pointing to the configuration file that you wish to run on:
 
-`./example1 --xml ../../xml/example.xml``
+`./example1 --xml ../../xml/example.xml --print``
 
-For this particular example (if using the example.xml exactly as is) it should take ~3-4 mins on the gpvms. 
+For this particular example (if using the example.xml exactly as is) it should take ~5-6 mins on the gpvms (if print mode is turned on with --print or -p) and 3-4 mins if the print mode is turned off (default). 
 
 ## Understanding the outputs
-If successful there should be four output root files. Two will be of the form `EXAMPLE1.SBNcovar.root` and `EXAMPLE1.SBNspec.root` and consist of the raw data files produced corresponding to the covariance matrices and the central value spectra respectively. 
+If successful there should be two output root files. These will be of the form `EXAMPLE1.SBNcovar.root` and `EXAMPLE1.SBNspec.root` and consist of the raw data files produced corresponding to the covariance matrices and the central value spectra respectively. 
 
-The remaining two contain the same information but in more human friendly plot form `SBNfit_covariance_plots_EXAMPLE1.root` and `SBNfit_spectrum_plots_EXAMPLE1.root`. We will look at these first:
+If the example was run in print mode (with --print argument) an additional three files will be created containing the same information but in more human friendly plot form `SBNfit_covariance_plots_EXAMPLE1.root`, `SBNfit_variation_plots_EXAMPLE1.root` and `SBNfit_spectrum_plots_EXAMPLE1.root`. We will look at these first:
 
 ### SBNfit_covariance_plots_EXAMPLE1.root
 This file contains 3 plots:
