@@ -1,0 +1,1 @@
+![Gif](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/discover_concept.gif?raw=true)
