@@ -26,7 +26,7 @@ with attributes `name` which is a unique string to identify it and `use` which c
 
 ## Detectors
 This allows for multiple detector combined fits
-e.g
+e.g:
 * MiniBooNE + MicroBooNE
 * SBN: SBND +/ uBooNE +/ ICARUS
 * DUNE near +/ far detector
@@ -49,7 +49,7 @@ Each channel represents the final measured spectra in some reconstructed variabl
 The attribute `unit` is purely for plotting and titles. Different channels can have different binning schemes and you can have as many channels as you like.
 
 
-Other example channels could be (Note that a channel can be in any reconstructed variable that you wish, not just energy).
+Other example channels could be (and note that a channel can be in any reconstructed variable that you wish, not just energy):
 * CC 1e1p (reconstructed energy)
 * CC 1m0p (reco muon energy)
 * NC 1gamma1p (reco shower energy)
