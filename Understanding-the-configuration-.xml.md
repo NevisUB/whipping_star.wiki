@@ -4,6 +4,8 @@ At the core of SBNfit is the concept of a combined side-by-side experimental mea
 
 This .xml file that is used to ensure consistency across all SBNspec's and derivative classes and to help with bookkeeping for collapsing covariance matrices in the case of large numbers of side-by-side fits. 
 
+For an example of a full .xml please see [this example.xml used in the workshop](https://github.com/NevisUB/whipping_star/blob/master/xml/example.xml)
+
 First lets go over what we mean by modes, detectors, channels and subchannels:
 
 ## Mode
