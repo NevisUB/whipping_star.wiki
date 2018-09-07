@@ -105,6 +105,10 @@ If successful there should be two output root files. These will be of the form `
 
 If the example was run in print mode (with --print argument) an additional three files will be created containing the same information but in more human friendly plot form `SBNfit_covariance_plots_EXAMPLE1.root`, `SBNfit_variation_plots_EXAMPLE1.root` and `SBNfit_spectrum_plots_EXAMPLE1.root`. We will look at these first:
 
+### SBNfit_spectrum_plots_EXAMPLE1.root
+This file will have a single canvas for each channel, containing a stacked histogram of all subchannels allowing for quick viewing of the spectra in all modes and detectors. 
+
+
 ### SBNfit_covariance_plots_EXAMPLE1.root
 This file contains 3 plots:
 
