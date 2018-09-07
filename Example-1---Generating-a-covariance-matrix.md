@@ -66,6 +66,8 @@ The `scale` attribute allows for an overall normalization for the file if you wi
 ## The example code - constructing a covariance matrix
 The example code can be found in [examples/example_1.cxx](https://github.com/NevisUB/whipping_star/blob/master/examples/example_1.cxx) but we will step through the important lines here.
 
+The first bit of the code is just a simple handling of command line input arguments.
+
 
 
 ## Running the example
@@ -74,7 +76,7 @@ If compilation was successful, in `/build/example`  there will be an executable 
 
 `./example1 --xml ../../xml/example.xml --print``
 
-For this particular example (if using the example.xml exactly as is) it should take ~5-6 mins on the gpvms (if print mode is turned on with --print or -p) and 3-4 mins if the print mode is turned off (default). 
+For this particular example (if using the example.xml exactly as is) it should take ~5-6 mins on the gpvms (if print mode is turned on with --print or -p) and 3-4 mins if the print mode is turned off (default). See `./example1 --help`  for more details
 
 ## Understanding the outputs
 If successful there should be two output root files. These will be of the form `EXAMPLE1.SBNcovar.root` and `EXAMPLE1.SBNspec.root` and consist of the raw data files produced corresponding to the covariance matrices and the central value spectra respectively. 
