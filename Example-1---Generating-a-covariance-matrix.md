@@ -125,5 +125,5 @@ This file contains a directory for every variation in the eventweight class, and
 
 Shown below are two examples, the black crosses show the central value and each multicolored line shows a separate universe's reweighing of the central value.
 
-~[](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/genieqema.png?raw=true)
-~[](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/kplus_feynmanScaling.png?raw=true)
+![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/genieqema.png?raw=true)
+![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/kplus_feynmanScaling.png?raw=true)
