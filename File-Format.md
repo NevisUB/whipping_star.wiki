@@ -12,7 +12,7 @@ The weights branch is the standard EventWeight class format in which the string 
 
 If the `weights` branch has a variation corresponding to the `bnbcorrection` weight, then this is used as a overall weight to all universes and not included in the covariance matrix calculation.
 
-Multiple such files (or multiple TTrees in a single file), each corresponding to a different sample or background that one wishes to treat independently, are then used together in SBNfit to construct the covariance matrix. See [Constructing a covariance matrix](https://github.com/NevisUB/whipping_star/wiki/Constructing-a-covariance-matrix). 
+Multiple such files (or multiple TTrees in a single file), each corresponding to a different sample or background that one wishes to treat independently, are then used together in SBNfit to construct the covariance matrix. See [Constructing a covariance matrix](https://github.com/NevisUB/whipping_star/wiki/Understanding-the-configuration-.xml). 
 
 If one wishes to do neutrino oscillation studies then in addition to the above two branches the file (or associated friend tree) must also contain
 * A branch corresponding to true neutrino energy
