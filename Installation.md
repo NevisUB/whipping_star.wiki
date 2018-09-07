@@ -4,7 +4,7 @@ First things first, clone the git repository somewhere you'd like and hop inside
 git clone https://github.com/NevisUB/whipping_star.git   
 cd  whipping_star
 ```
-SBNFit requires some special libraries to work, so from within the base repository source our setup script, setup.sh, to get everything properly loaded up (for gpvm's that is)!
+SBNFit requires some special libraries to work, so from within the base repository source our setup script, [setup.sh](https://github.com/NevisUB/whipping_star/blob/master/setup.sh), to get everything properly loaded up (for gpvm's that is)!
 ```
 . setup.sh
 ```
