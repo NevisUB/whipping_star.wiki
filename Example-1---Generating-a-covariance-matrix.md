@@ -80,6 +80,8 @@ identify outputs. The main bit of the code is very straightforward, most of the 
 	//Form the covariance matrix from loaded weights and MC events
 	example_multisim.formCovarianceMatrix(tag);
 
+That is all! This produces all you need to continue, however, for more human readable plots 
+
 	if(print_mode){
 		//and make some plots of the resulting things
 		//Will be outputted in the form: SBNfit_covariance_plots_TAG.root
@@ -117,3 +119,7 @@ An example correlation matrix and covariance matrix is shown below: Note that bl
 ![](https://github.com/NevisUB/whipping_star/blob/master/examples/wiki_plots/frac_covariance_matrix.png?raw=true)
 
 Generated at the same time is individual covariance and correlation matrix plots in the same manner, inside the `individualDir` directory. They are all labeled by which eventweight variation they originate from. Note that due to low numbers of universes in some variations, as well as the fact not all variations affect all subchannels, they are coarser with more negative spaces.
+
+### SBNfit_variance_plots_EXAMPLE1.root
+This file contains a directory for every variation in the eventweight class, and for each variation plots each subchannel's central value alongside every reweighted variation. This is particularly useful to see exactly how each variation effects each and every bin of each subchannel. Note that many variations have no impact on certain reconstructed variables so some of these only show the central value prediction. 
+
