@@ -67,7 +67,27 @@ The `scale` attribute allows for an overall normalization for the file if you wi
 The example code can be found in [examples/example_1.cxx](https://github.com/NevisUB/whipping_star/blob/master/examples/example_1.cxx) but we will step through the important lines here.
 
 The first bit of the code is just a simple handling of command line input arguments.
+identify outputs. The main bit of the code is very straightforward, most of the details are in the .xml file.
 
+	std::string tag = "EXAMPLE1";
+
+	std::cout<<"Begining Covariance Calculation for tag: "<<tag<<std::endl;
+
+	//Create a SBNmultisim object initilizing with the inputted xml
+	//This will load all the files and weights as laid out
+	SBNmultisim example_multisim(xml);
+
+	//Form the covariance matrix from loaded weights and MC events
+	example_multisim.formCovarianceMatrix(tag);
+
+	if(print_mode){
+		//and make some plots of the resulting things
+		//Will be outputted in the form: SBNfit_covariance_plots_TAG.root
+		example_multisim.printMatricies(tag);
+
+		//Will be outputted in the form: SBNfit_variation_plots_TAG.root
+		example_multisim.printVariations(tag);
+	}
 
 
 ## Running the example
