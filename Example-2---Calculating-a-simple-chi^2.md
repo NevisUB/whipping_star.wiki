@@ -11,3 +11,7 @@ The start is the same simple command line nonsense and we will ignore that. In t
 5. Make quick plot of it
 
 # Running example2
+./example2 --xml example.xml 
+
+There should 1 plot produced, EXAMPLE2_simple_scaling.pdf. 
+Recall that this is an arbitrary toy model!
