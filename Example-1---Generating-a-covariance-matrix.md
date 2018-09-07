@@ -96,7 +96,7 @@ That is all! This produces all you need to continue, however, for more human rea
 
 If compilation was successful, in `/build/example`  there will be an executable `example1` . Running this is as as straightforward as pointing to the configuration file that you wish to run on:
 
-`./example1 --xml ../../xml/example.xml --print``
+```./example1 --xml ../../xml/example.xml --print```
 
 For this particular example (if using the example.xml exactly as is) it should take ~5-6 mins on the gpvms (if print mode is turned on with --print or -p) and 3-4 mins if the print mode is turned off (default). See `./example1 --help`  for more details
 
