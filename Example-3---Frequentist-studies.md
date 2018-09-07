@@ -10,16 +10,16 @@ These are both toy examples meant only to instruct on statistics, not based on a
 
 # Running the code
 Similar to example 2, for example 3 to work one must have already successfully ran example 1.
-To run with Poission sampling only:
+To run with 40k (default) MC poission sampled fake data spectra only:
 
 
-```./example3 --xml example.xml ```
+```./example3 --xml example.xml -n 40000 ```
 
 
 To run with sampling from the calculated covariance matrix:
 
 
-```./example3 --xml example.xml --covariance```
+```./example3 --xml example.xml --covariance -n 40000```
 
 
 Note: Sampling from the covariance matrix was added from a forked branch just yesterday and testing is underway to ensure everything is working, so treat this as preliminary functionality at the moment.
