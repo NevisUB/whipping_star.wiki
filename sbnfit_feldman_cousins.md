@@ -40,3 +40,4 @@ For this setup (2500 pseudo-experiment universes) and 1008 gridpoints this is a 
 * Calculating the delta_chi^2 distribution for all pseudo-experiments at 1 grid-point:  ~50 mins
 * Estimated total time on 1 core for full grid: ~840 hours  (35 Days)
 
+In reality for a fit we would want O(10k) universes, with a grid of 100x100 for appearance/disapearance only and 100x25x25 for combined appearance/disapearance
