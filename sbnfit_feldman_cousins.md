@@ -13,7 +13,7 @@ The  possible arguments for this are currently:
                         --       test : Just a testbed. Can be ignored
 --- Optional arguments: ---
         -s      --stat          Stat only runs
-        -n      --number        Set Number of pseudo experiments to simulate (default 1000)
+        -n      --number        Set Number of pseudo experiments to simulate (default 2500)
         -h      --help          This help menu.
 ```
 
@@ -33,10 +33,10 @@ $ ./sbnfit_feldman_cousins --xml sbn_full_gpvms.xml --tag BOTHv2 --mode feldman 
 
 This will produce a fair amount of output which I will discuss later. This example is for a pretty coarse grid in delta m^2 (21 steps) and sin^22theta(emu) (48 steps) corresponding to  1008 total grid-points. We have 11 bins in the nue-channel and 19 in the numu-channel. 
 
-For this setup (1000 pseudo-experiment universes) and 1008 gridpoints this is a rough breakdown of timeframes on uboonegpvm04
+For this setup (2500 pseudo-experiment universes) and 1008 gridpoints this is a rough breakdown of timeframes on uboonegpvm04
 
 * Initial bookkeeping and compute all oscillated spectra from precomputed frequencies:  ~22 mins
 * Calculate full covariance matrix, collapsed and and inverted also for all gridpoints: ~5 mins
-* Calculating the delta_chi^2 distribution for all pseudo-experiments at 1 grid-point:  ~20 mins
-* Estimated total time on 1 core for full grid: ~336 hours
+* Calculating the delta_chi^2 distribution for all pseudo-experiments at 1 grid-point:  ~50 mins
+* Estimated total time on 1 core for full grid: ~840 hours  (35 Days)
 
