@@ -34,9 +34,10 @@ $ cd build
 $ cmake ..
 $ make
 $ cd bin
-$ tar -xvzf ../../examples/SBN_suite/sbn_gpvm_example.tar.gz .
+$ tar -xvzf ../../examples/SBN_suite/sbn_gpvm_example.tar.gz 
 $ ./sbnfit_feldman_cousins --xml sbn_full_gpvms.xml --tag BOTHv2 --mode feldman --number 1000 > log.v1
 ```
+
 
 This will produce a fair amount of output which I will discuss later. This example is for a pretty coarse grid in delta m^2 (21 steps) and sin^22theta(emu) (48 steps) corresponding to  1008 total grid-points. We have 11 bins in the nue-channel and 19 in the numu-channel. 
 
