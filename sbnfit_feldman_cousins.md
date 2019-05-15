@@ -1,3 +1,10 @@
+Traditionally, once you have root files containing the events and eventweight's that you require the workflow is
+1. Run `sbnfit_make_covariance` to build the covariance matrix
+2. Run `sbnfit_feldman_cousins` in `gen` mode to generate the precalculated frequency spectra
+3. Finally actually run `sbnfit_feldman_cousins` to perform the fit.
+
+For convenience, the results of stages 1 and 2 are already contained in `examples/SBN_suite/sbn_gpvm_example.tar.gz` and can be extracted immediately.
+
 ### A quick document on running the prepackaged `sbnfit_feldman_cousins` executable.
 **NOTE:** should be on the feature branch `feature/markross_feldmancousins` to have access to these tools
 
