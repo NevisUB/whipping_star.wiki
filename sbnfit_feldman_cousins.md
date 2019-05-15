@@ -1,4 +1,5 @@
 ### A quick document on running the prepackaged `sbnfit_feldman_cousins` executable.
+**NOTE:** should be on the feature branch `feature/markross_feldmancousins` to have access to these tools
 
 The  possible arguments for this are currently:
 ```
@@ -29,3 +30,13 @@ $ cd bin
 $ tar -xvzf ../../examples/SBN_suite/sbn_gpvm_example.tar.gz .
 $ ./sbnfit_feldman_cousins --xml sbn_full_gpvms.xml --tag BOTHv2 --mode feldman --number 1000 > log.v1
 ```
+
+This will produce a fair amount of output which I will discuss later. This example is for a pretty coarse grid in delta m^2 (21 steps) and sin^22theta(emu) (48 steps) corresponding to  1008 total grid-points. We have 11 bins in the nue-channel and 19 in the numu-channel. 
+
+For this setup (1000 pseudo-experiment universes) and 1008 gridpoints this is a rough breakdown of timeframes on uboonegpvm04
+
+* Initial bookkeeping and compute all oscillated spectra from precomputed frequencies:  ~22 mins
+* Calculate full covariance matrix, collapsed and and inverted also for all gridpoints: ~5 mins
+* Calculating the delta_chi^2 distribution for all pseudo-experiments at 1 grid-point:   ZZ mins
+* Estimated total time on 1 core:  
+
