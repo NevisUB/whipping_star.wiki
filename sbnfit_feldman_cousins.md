@@ -37,6 +37,6 @@ For this setup (1000 pseudo-experiment universes) and 1008 gridpoints this is a 
 
 * Initial bookkeeping and compute all oscillated spectra from precomputed frequencies:  ~22 mins
 * Calculate full covariance matrix, collapsed and and inverted also for all gridpoints: ~5 mins
-* Calculating the delta_chi^2 distribution for all pseudo-experiments at 1 grid-point:   ZZ mins
-* Estimated total time on 1 core:  
+* Calculating the delta_chi^2 distribution for all pseudo-experiments at 1 grid-point:  ~20 mins
+* Estimated total time on 1 core for full grid: ~336 hours
 
