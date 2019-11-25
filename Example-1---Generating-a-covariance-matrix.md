@@ -11,23 +11,23 @@ In this simplified example we will have
 
 This is included in the [example.xml](https://github.com/NevisUB/whipping_star/blob/master/xml/example.xml) as follows:
 
-    <mode name="nu" use="1"/>
-    <detector name="uBooNE" use="1" />
+    <mode name="nu" />
+    <detector name="uBooNE"  />
 
-    <channel name="nue" unit="MeV" use="1" numbins="16">
+    <channel name="nue" unit="MeV" >
                 <bins edges="100 200 300 400 500 600 700 800 900 1000 1200 1400 1600 1800 2000 2500 3000" />
-                <subchannel name="intrinsic" use="1" osc = "0"/>
-                <subchannel name="leesignal" use="1" osc = "0"/>
+                <subchannel name="intrinsic"  osc = "0"/>
+                <subchannel name="leesignal"  osc = "0"/>
     </channel>
 
-    <channel name="numu" unit="MeV" use="1" numbins="16">
+    <channel name="numu" unit="MeV" >
                 <bins edges="100 200 300 400 500 600 700 800 900 1000 1200 1400 1600 1800 2000 2500 3000"/>
-                <subchannel name="intrinsic" use="1" osc = "0"/>
+                <subchannel name="intrinsic" osc = "0"/>
     </channel>
 
-    <channel name="ccpi0" unit="MeV" use="1" numbins="6">
+    <channel name="ccpi0" unit="MeV" >
                 <bins edges="0 200 400 600 800 1000 2000" />
-                <subchannel name="intrinsic" use="1" osc = "0"/>
+                <subchannel name="intrinsic" osc = "0"/>
     </channel>
  
 
@@ -52,14 +52,15 @@ In addition to the layout of the modes, detectors, channels and subchannels, the
 
 We want to associate a branch in each file with a subchannel as defined in the .xml. E.g we want the branch `ereco` in the TTree `events`  of file `1m1p.root` to be associated to the subchannel `nu_uboone_numu_intrinsic`. This is included in the .xml in a relatively self explanatory way as follows:
 
-     <MultisimFile treename="events" filename="/uboone/data/users/markross/SBNfit_example_data/1m1p.root" scale ="1.0" maxevents ="50000" >
-          <parameters names = "ALL"/>
-          <branch
-               name="ereco"
-               type="double"
-               associated_subchannel="nu_uBooNE_numu_intrinsic"
+  <MultisimFile treename="events" filename="/uboone/data/users/markross/SBNfit_example_data/1e1p.root" scale = "1.0" maxevents ="10000" pot = "3.3e23" >
+      <friend treename = "lee_signal_weights" filename="/uboone/data/users/markross/SBNfit_example_data/lee_signal_friend_tree.root"/>
+      <branch
+          name="ereco"
+          type="double"
+          associated_subchannel="nu_uBooNE_nue_leesignal"
+          additional_weight="lee_signal_weights.lee_weights"
           />
-     </MultisimFile>
+  </MultisimFile>
 
 The `scale` attribute allows for an overall normalization for the file if you wish to model a certain POT, and the `maxevents` attribute useful for running over a smaller subset for quick tests. Note the branch attribute `name` must correspond exactly to the TTree branch name and the associated_subchannel must match one as defined in the .xml file. 
 
