@@ -64,7 +64,7 @@ We want to associate a branch in each file with a subchannel as defined in the .
           />
   </MultisimFile>
 ```
-The `scale` attribute allows for an overall normalization for the file if you wish to model a certain POT, and the `maxevents` attribute useful for running over a smaller subset for quick tests. Note the branch attribute `name` must correspond exactly to the TTree branch name and the associated_subchannel must match one as defined in the .xml file. 
+The `pot` attribute of the file is the total POT for the file, used for normalization. The `scale` attribute allows for an overall normalization shift the file, and the `maxevents` attribute useful for running over a smaller subset for quick tests. Note the branch attribute `name` must correspond exactly to the TTree branch name and the associated_subchannel must match one as defined in the .xml file. 
 
 ## The example code - constructing a covariance matrix
 The example code can be found in [examples/example_1.cxx](https://github.com/NevisUB/whipping_star/blob/master/examples/example_1.cxx) but we will step through the important lines here.
