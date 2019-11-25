@@ -60,6 +60,7 @@ We want to associate a branch in each file with a subchannel as defined in the .
           type="double"
           associated_subchannel="nu_uBooNE_nue_leesignal"
           additional_weight="lee_signal_weights.lee_weights"
+          eventweight_branch_name="weights"
           />
   </MultisimFile>
 ```
