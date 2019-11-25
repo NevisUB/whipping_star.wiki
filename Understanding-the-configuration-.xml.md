@@ -44,7 +44,7 @@ Detectors are added in a manner the same as modes, via the tag:
 ## Channels
 Each channel represents the final measured spectra in some reconstructed variable in a single mode and detector. Examples of channels would be "nue appearance energy spectra at MicroBooNE in neutrino mode" (e.g nu_uboone_nue). 
 
-    <channel name="nue" unit="MeV" use="1" numbins="16">
+    <channel name="nue" unit="MeV">
         <bins edges="100 200 300 400 500 600 700 800 900 1000 1200 1400 1600 1800 2000 2500 3000" />
     </channel>`
 
@@ -64,10 +64,10 @@ The purpose of subchannels is to allow each and every background and signal to b
 
 Expanding the example above with two subchannels corresponding to intrinsic backgrounds and an LEE signal in the .xml would look like:
 
-    <channel name="nue" unit="MeV" use="1" numbins="16">
+    <channel name="nue" unit="MeV" >
         <bins  edges="100 200 300 400 500 600 700 800 900 1000 1200 1400 1600 1800 2000 2500 3000"   />
-        <subchannel name="intrinsic" use="1" osc = "0"/>
-        <subchannel name="leesignal" use="1" osc = "0"/>
+        <subchannel name="intrinsic" osc = "0"/>
+        <subchannel name="leesignal" osc = "0"/>
     </channel>
 
 Note the `osc' attribute is used to say if they channel should be oscillated (only of use in later oscillations examples) for now keep it at 0. 
