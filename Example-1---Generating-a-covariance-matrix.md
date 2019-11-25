@@ -52,6 +52,7 @@ In addition to the layout of the modes, detectors, channels and subchannels, the
 
 We want to associate a branch in each file with a subchannel as defined in the .xml. E.g we want the branch `ereco` in the TTree `events`  of file `1m1p.root` to be associated to the subchannel `nu_uboone_numu_intrinsic`. This is included in the .xml in a relatively self explanatory way as follows:
 
+```
   <MultisimFile treename="events" filename="/uboone/data/users/markross/SBNfit_example_data/1e1p.root" scale = "1.0" maxevents ="10000" pot = "3.3e23" >
       <friend treename = "lee_signal_weights" filename="/uboone/data/users/markross/SBNfit_example_data/lee_signal_friend_tree.root"/>
       <branch
@@ -61,7 +62,7 @@ We want to associate a branch in each file with a subchannel as defined in the .
           additional_weight="lee_signal_weights.lee_weights"
           />
   </MultisimFile>
-
+```
 The `scale` attribute allows for an overall normalization for the file if you wish to model a certain POT, and the `maxevents` attribute useful for running over a smaller subset for quick tests. Note the branch attribute `name` must correspond exactly to the TTree branch name and the associated_subchannel must match one as defined in the .xml file. 
 
 ## The example code - constructing a covariance matrix
